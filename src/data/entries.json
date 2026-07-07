@@ -1,0 +1,335 @@
+[
+  {
+    "slug": "turmeric-milk",
+    "name": "Turmeric Milk (Haldi Doodh)",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "Cold & respiratory",
+    "summary": "Warm milk with turmeric, traditionally taken for coughs, colds, and inflammation.",
+    "citation": {
+      "source": "Charaka Samhita",
+      "locator": "Sutrasthana, ch. 00, v. 00 (PLACEHOLDER)",
+      "original": "हरिद्रा क्षीरसंयुक्ता … (PLACEHOLDER — verify before launch)",
+      "translation": "Turmeric combined with milk … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "Turmeric (haldi) was classified as warming and drying, used to balance kapha and clear the channels; combined with milk it was given for respiratory complaints and general recovery.",
+    "historicalContext": "Turmeric milk is one of the most widespread household remedies across the Indian subcontinent, prepared nightly in many homes and mentioned across classical and folk sources.",
+    "researchLinks": [
+      { "label": "Curcumin and inflammation — review (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["May interact with blood thinners", "Consult a doctor for persistent symptoms"]
+  },
+  {
+    "slug": "tulsi-tea",
+    "name": "Tulsi (Holy Basil) Infusion",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "Cold & respiratory",
+    "summary": "An infusion of tulsi leaves taken for coughs, colds, and daily wellbeing.",
+    "citation": {
+      "source": "Classical Ayurvedic materia medica",
+      "locator": "PLACEHOLDER — verify before launch",
+      "original": "तुलसी … (PLACEHOLDER)",
+      "translation": "Holy basil … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "Tulsi was revered both medicinally and spiritually, considered protective and cleansing, and used for respiratory and febrile complaints.",
+    "historicalContext": "Tulsi holds a sacred place in Hindu households, often grown in a dedicated courtyard planter and used in both ritual and remedy.",
+    "researchLinks": [
+      { "label": "Ocimum sanctum — clinical review (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Consult a doctor for persistent symptoms"]
+  },
+  {
+    "slug": "ginger-nausea",
+    "name": "Ginger for Nausea",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "Digestion",
+    "summary": "Fresh ginger, chewed or taken as tea, traditionally used to settle nausea and aid digestion.",
+    "citation": {
+      "source": "Ayurvedic dietetics (pathya)",
+      "locator": "PLACEHOLDER — verify before launch",
+      "original": "आर्द्रकम् … (PLACEHOLDER)",
+      "translation": "Fresh ginger … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "Ginger (adrak) was considered a kindler of the digestive fire (agni), used before meals and to relieve nausea and bloating.",
+    "historicalContext": "Ginger appears across Ayurvedic, Unani, and East Asian traditions as a digestive and anti-nausea staple.",
+    "researchLinks": [
+      { "label": "Ginger for nausea — systematic review (PLACEHOLDER)", "url": "https://www.cochranelibrary.com/", "publisher": "Cochrane" }
+    ],
+    "cautions": ["Seek medical care for severe or persistent vomiting"]
+  },
+  {
+    "slug": "neem-skin",
+    "name": "Neem for Skin Complaints",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "Skin",
+    "summary": "Neem leaves, applied as a paste or bath, traditionally used for itching, acne, and minor skin infections.",
+    "citation": {
+      "source": "Sushruta Samhita",
+      "locator": "Chikitsasthana, ch. 00 (PLACEHOLDER)",
+      "original": "निम्ब … (PLACEHOLDER)",
+      "translation": "Neem … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "Neem (nimba) was considered bitter and cooling, used to purify the blood and skin and to counter itching and eruptions.",
+    "historicalContext": "Neem is woven into daily life across India — from twig toothbrushes to leaves in stored grain — and is a mainstay of skin remedies.",
+    "researchLinks": [
+      { "label": "Azadirachta indica antimicrobial activity (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Do not ingest neem oil in quantity — it can be toxic", "Patch-test before applying to skin"]
+  },
+  {
+    "slug": "honey-for-cough",
+    "name": "Honey for a Night Cough",
+    "tradition": "Indian Folk",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "Cold & respiratory",
+    "summary": "A spoon of honey to soothe a cough, especially at night — a common folk remedy with modern support.",
+    "citation": {
+      "source": "Folk household practice",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "A spoonful of honey to quiet the throat … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Honey was valued for coating and soothing the throat; it is used across many cultures for coughs and sore throats.",
+    "historicalContext": "Honey as a cough soother is near-universal, and remains a first-line home remedy recommended for older children and adults.",
+    "researchLinks": [
+      { "label": "Honey for acute cough in children — review (PLACEHOLDER)", "url": "https://www.cochranelibrary.com/", "publisher": "Cochrane" }
+    ],
+    "cautions": ["Never give honey to infants under 12 months — risk of botulism"]
+  },
+  {
+    "slug": "amla-vitamin-c",
+    "name": "Amla (Indian Gooseberry)",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 1,
+    "category": "General wellness",
+    "summary": "Amla, eaten fresh or dried, traditionally taken as a rejuvenating tonic rich in vitamin C.",
+    "citation": {
+      "source": "Charaka Samhita — Rasayana",
+      "locator": "Chikitsasthana (PLACEHOLDER)",
+      "original": "आमलकी … (PLACEHOLDER)",
+      "translation": "Amalaki, foremost of rejuvenators … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Amla (amalaki) is a celebrated rasayana (rejuvenative), considered to balance all three doshas and support longevity and digestion.",
+    "historicalContext": "Amla anchors classic formulations like Chyawanprash and Triphala and is eaten fresh, pickled, or dried across India.",
+    "researchLinks": [
+      { "label": "Emblica officinalis vitamin C and antioxidant content (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Very sour — may aggravate acidity in some people"]
+  },
+  {
+    "slug": "triphala-digestion",
+    "name": "Triphala for Digestion",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 2,
+    "category": "Digestion",
+    "summary": "A three-fruit powder taken at night, traditionally used to ease constipation and support digestion.",
+    "citation": {
+      "source": "Ayurvedic formularies",
+      "locator": "PLACEHOLDER — verify before launch",
+      "original": "त्रिफला … (PLACEHOLDER)",
+      "translation": "The three fruits — amalaki, bibhitaki, haritaki … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Triphala combines three fruits said to gently cleanse and tone the digestive tract without harsh purgation.",
+    "historicalContext": "Triphala is among the most widely used Ayurvedic formulations, taken as a daily digestive and detox tonic for centuries.",
+    "researchLinks": [
+      { "label": "Triphala — preliminary studies (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Not for use in pregnancy without guidance", "See a doctor for persistent constipation"]
+  },
+  {
+    "slug": "ajwain-water",
+    "name": "Ajwain (Carom) Water for Indigestion",
+    "tradition": "Indian Folk",
+    "mode": "remedy",
+    "tier": 2,
+    "category": "Digestion",
+    "summary": "Water boiled with carom seeds, sipped to relieve bloating and indigestion.",
+    "citation": {
+      "source": "Regional folk practice",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "Carom seeds steeped in warm water … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Ajwain was considered warming and carminative, used to relieve gas, bloating, and stomach cramps.",
+    "historicalContext": "Ajwain water is a go-to kitchen remedy across North India and is often given to new mothers and after heavy meals.",
+    "researchLinks": [],
+    "cautions": ["Traditional practice with limited modern study", "Consult a doctor for ongoing digestive trouble"]
+  },
+  {
+    "slug": "giloy-immunity",
+    "name": "Giloy (Guduchi) for Immunity",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 2,
+    "category": "General wellness",
+    "summary": "Stems of the giloy vine, taken as juice or decoction, traditionally used as an immunity and fever tonic.",
+    "citation": {
+      "source": "Ayurvedic materia medica",
+      "locator": "PLACEHOLDER — verify before launch",
+      "original": "गुडूची … (PLACEHOLDER)",
+      "translation": "Guduchi, the protector … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Giloy (guduchi) was regarded as a rasayana and fever remedy, thought to strengthen resistance and clear toxins.",
+    "historicalContext": "Giloy saw a surge of popular use as an immunity tonic, though its evidence base remains limited and mixed.",
+    "researchLinks": [
+      { "label": "Tinospora cordifolia — review of evidence (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Rare reports of liver injury — stop and see a doctor if unwell", "Avoid in autoimmune conditions without guidance"]
+  },
+  {
+    "slug": "fenugreek-lactation",
+    "name": "Fenugreek (Methi) for Milk Supply",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 2,
+    "category": "Women's health",
+    "summary": "Fenugreek seeds, taken by nursing mothers, traditionally believed to support breast-milk supply.",
+    "citation": {
+      "source": "Ayurvedic postnatal practice",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "Methi given to the new mother … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Fenugreek was considered strengthening and galactagogue (milk-promoting), given in postnatal diets.",
+    "historicalContext": "Fenugreek features in postnatal foods like methi laddu across India and in many other galactagogue traditions worldwide.",
+    "researchLinks": [
+      { "label": "Fenugreek and lactation — mixed evidence (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Discuss with a doctor or lactation consultant", "Can affect blood sugar"]
+  },
+  {
+    "slug": "mustard-oil-infant-massage",
+    "name": "Mustard Oil Infant Massage",
+    "tradition": "Indian Folk",
+    "mode": "remedy",
+    "tier": 2,
+    "category": "General wellness",
+    "summary": "Warm mustard-oil massage for babies, traditionally believed to strengthen bones and aid sleep.",
+    "citation": {
+      "source": "Folk childcare practice",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "The infant is massaged with warm oil … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Oil massage (malish) was believed to nourish the growing body, improve circulation, and settle the baby.",
+    "historicalContext": "Daily infant massage is a deeply rooted ritual of care across South Asia, often performed by grandmothers.",
+    "researchLinks": [
+      { "label": "Infant massage and oils — review (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Some studies question mustard oil for infant skin — ask your pediatrician", "Never massage a distressed or unwell infant without medical advice"]
+  },
+  {
+    "slug": "lead-surma-eyes",
+    "name": "Lead-based Surma (Kohl) for the Eyes",
+    "tradition": "Indian Folk",
+    "mode": "remedy",
+    "tier": 3,
+    "category": "Eye care",
+    "summary": "A traditional eye cosmetic and remedy, some preparations of which contained lead compounds.",
+    "citation": {
+      "source": "Regional folk-medicine records",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "Applied to the rims of the eyes … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "Surma was believed to cool and strengthen the eyes and protect against infection and the evil eye.",
+    "historicalContext": "While kohl has a long cosmetic and ritual history, some traditional surma preparations were found to contain dangerous levels of lead.",
+    "researchLinks": [
+      { "label": "Lead content of traditional kohl — advisory (PLACEHOLDER)", "url": "https://www.who.int/", "publisher": "WHO" }
+    ],
+    "cautions": ["Lead-based preparations are toxic", "Especially dangerous for infants and children", "Do not use — modern evidence shows harm"]
+  },
+  {
+    "slug": "mercury-rasa-preparation",
+    "name": "Mercury-based Rasa Preparations",
+    "tradition": "Ayurveda",
+    "mode": "remedy",
+    "tier": 3,
+    "category": "General wellness",
+    "summary": "Historical mercury- and heavy-metal-based tonics from rasa shastra, now known to risk serious poisoning.",
+    "citation": {
+      "source": "Rasa Shastra texts",
+      "locator": "PLACEHOLDER — verify before launch",
+      "original": "पारद … (PLACEHOLDER)",
+      "translation": "Purified mercury preparations … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Rasa shastra held that elaborately processed metals and minerals, including mercury, could become potent rejuvenatives.",
+    "historicalContext": "These preparations reflect a sophisticated historical alchemy, but modern testing links some products to heavy-metal poisoning.",
+    "researchLinks": [
+      { "label": "Heavy metals in some herbo-mineral products (PLACEHOLDER)", "url": "https://pubmed.ncbi.nlm.nih.gov/", "publisher": "PubMed" }
+    ],
+    "cautions": ["Mercury and heavy metals are toxic", "Can cause serious, lasting harm", "Do not use — presented as history only"]
+  },
+  {
+    "slug": "kajal-evil-eye",
+    "name": "Kajal Dot Against the Evil Eye (Nazar)",
+    "tradition": "Indian Folk",
+    "mode": "heritage",
+    "category": "Ritual & protection",
+    "summary": "A small kajal dot placed on an infant to ward off the evil eye — a cultural custom, not a medical practice.",
+    "citation": {
+      "source": "Documented folk custom",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "A black mark is placed to avert the gaze … (PLACEHOLDER — verify before launch)",
+      "placeholder": true
+    },
+    "rationale": "The dark mark is believed to make the child appear less 'perfect' and so deflect envious or harmful attention (nazar).",
+    "historicalContext": "The evil-eye belief spans many cultures; in India the protective kajal dot (kala teeka) on infants is a widespread and enduring custom.",
+    "researchLinks": [],
+    "cautions": ["Presented as cultural heritage, not a health claim", "Avoid lead-based kajal on skin near the eyes"]
+  },
+  {
+    "slug": "nazar-lemon-chili",
+    "name": "Lemon-and-Chilli Charm (Nimbu-Mirchi)",
+    "tradition": "Indian Folk",
+    "mode": "heritage",
+    "category": "Ritual & protection",
+    "summary": "A string of lemon and green chillies hung at doorways and vehicles to ward off the evil eye.",
+    "citation": {
+      "source": "Documented folk custom",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "Lemon and chillies strung to turn away misfortune … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "The charm is believed to absorb or deflect the evil eye and negative energy, protecting the home or shop.",
+    "historicalContext": "Nimbu-mirchi totems are a common sight on shopfronts, trucks, and thresholds across India, often refreshed weekly.",
+    "researchLinks": [],
+    "cautions": ["Presented as cultural heritage, not a health claim"]
+  },
+  {
+    "slug": "haldi-ceremony",
+    "name": "Haldi (Turmeric) Wedding Ceremony",
+    "tradition": "Indian Folk",
+    "mode": "heritage",
+    "category": "Ritual & ceremony",
+    "summary": "Turmeric paste applied to a bride and groom before marriage — a ritual of blessing and beauty.",
+    "citation": {
+      "source": "Documented wedding custom",
+      "locator": "PLACEHOLDER — verify before launch",
+      "translation": "Turmeric is applied to bless and brighten the couple … (PLACEHOLDER)",
+      "placeholder": true
+    },
+    "rationale": "Turmeric is considered auspicious and purifying; the ritual is believed to bless the couple and give a bridal glow.",
+    "historicalContext": "The haldi ceremony is a joyful pre-wedding ritual across many Indian communities, rich with music, color, and family.",
+    "researchLinks": [],
+    "cautions": ["Presented as cultural heritage, not a health claim", "Patch-test turmeric paste to avoid skin irritation"]
+  }
+]

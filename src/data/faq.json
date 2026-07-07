@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Is this medical advice?",
+    "a": "No. Ancestral Knowledge AI is an educational and cultural resource. It describes what traditions believed and what modern evidence says — it never diagnoses you and is never a substitute for a qualified doctor. Emergencies always route you to medical care first."
+  },
+  {
+    "q": "What do the evidence tiers mean?",
+    "a": "Every remedy carries exactly one tier. Tier 1 (Supported) has modern studies behind it. Tier 2 (Traditional only) has no modern evidence either way. Tier 3 (Contradicted / unsafe) is shown as history only because modern evidence shows it is harmful or ineffective."
+  },
+  {
+    "q": "Where does the knowledge come from?",
+    "a": "From original sources — classical texts, scriptures, and documented folk records — paired with reputable translations and mapped against modern research. In this preview build every citation is a clearly-marked placeholder pending expert review."
+  },
+  {
+    "q": "How do you handle dangerous remedies?",
+    "a": "They are labeled Tier 3 and presented purely as history, with an explicit 'do not use' message. We never provide dosages for potent or toxic substances, and we never advise stopping prescribed medication."
+  },
+  {
+    "q": "Which traditions are covered?",
+    "a": "The MVP focuses on Ayurveda and Indian folk practices, launched with expert review. Unani, Traditional Chinese Medicine, and European folk traditions are on the roadmap and shown as 'coming soon'."
+  },
+  {
+    "q": "Do you sell any remedies or supplements?",
+    "a": "No. We never sell remedies or supplements — doing so would compromise our neutrality. The product is purely a knowledge resource."
+  }
+]

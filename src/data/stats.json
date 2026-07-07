@@ -1,0 +1,6 @@
+[
+  { "label": "Reviewed entries", "value": 15, "suffix": "+" },
+  { "label": "Traditions mapped", "value": 5 },
+  { "label": "Source citations", "value": 42, "suffix": "+" },
+  { "label": "Evidence tiers", "value": 3 }
+]

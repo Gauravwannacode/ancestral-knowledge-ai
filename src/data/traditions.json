@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "ayurveda",
+    "name": "Ayurveda",
+    "region": "Indian subcontinent",
+    "blurb": "The classical Indian system of medicine, rooted in Sanskrit texts like the Charaka and Sushruta Samhitas.",
+    "status": "live"
+  },
+  {
+    "slug": "indian-folk",
+    "name": "Indian Folk",
+    "region": "Regional India",
+    "blurb": "Household and village remedies and rituals passed down orally across regional Indian traditions.",
+    "status": "live"
+  },
+  {
+    "slug": "unani",
+    "name": "Unani",
+    "region": "Greco-Arabic / South Asia",
+    "blurb": "A Greco-Arabic medical tradition preserved and developed across the Islamic world and South Asia.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "tcm",
+    "name": "Traditional Chinese Medicine",
+    "region": "East Asia",
+    "blurb": "A millennia-old East Asian system of herbal medicine, acupuncture, and dietary practice.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "european-folk",
+    "name": "European Folk",
+    "region": "Europe",
+    "blurb": "Monastic herbalism and village folk medicine from across the European traditions.",
+    "status": "coming-soon"
+  }
+]
