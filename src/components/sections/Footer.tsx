@@ -70,7 +70,11 @@ export function Footer() {
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-content flex-col items-center justify-between gap-2 px-6 py-6 text-xs text-muted sm:flex-row">
           <p>© {year} Ancestral Knowledge AI. Preview build — citations are placeholders.</p>
-          <p className="micro-label">— Wisdom, with receipts —</p>
+          <div className="flex gap-4">
+            <Link href="/privacy" className="hover:text-accent">Privacy</Link>
+            <Link href="/terms" className="hover:text-accent">Terms</Link>
+            <span className="micro-label">— Wisdom, with receipts —</span>
+          </div>
         </div>
       </div>
     </footer>
